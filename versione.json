@@ -1,10 +1,10 @@
 {
  "formato": 1,
- "n": 82,
- "v": "7.2",
+ "n": 83,
+ "v": "7.2.1",
  "minimo": 64,
- "file": "gioco/ga-82.bin",
- "byte": 1123506,
+ "file": "gioco/ga-83.bin",
+ "byte": 1123509,
  "note": [
   "Nomi su ogni sosta, scelta dal navigatore, dalla mappa e dallo schermo dell'auto"
  ]
