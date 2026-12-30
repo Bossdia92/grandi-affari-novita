@@ -1,13 +1,11 @@
 {
  "formato": 1,
- "n": 74,
- "v": "6.6.1",
+ "n": 75,
+ "v": "6.7",
  "minimo": 64,
- "file": "gioco/ga-74.bin",
- "byte": 584536,
+ "file": "gioco/ga-75.bin",
+ "byte": 591889,
  "note": [
-  "Controllo completo: corse in taxi e Uber senza attraversare le altre auto, niente pioggia nell'abitacolo",
-  "Meno memoria usata: più fluido dopo tante auto e tanti viaggi",
-  "Taxi o Uber anche da annunci, giornale e serate"
+  "Viaggi con la tua auto: scegli se guidare tu in autostrada o andare in automatico"
  ]
 }
