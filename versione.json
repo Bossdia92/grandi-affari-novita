@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 78,
- "v": "6.9.1",
+ "n": 79,
+ "v": "7.0",
  "minimo": 64,
- "file": "gioco/ga-78.bin",
- "byte": 599530,
+ "file": "gioco/ga-79.bin",
+ "byte": 1056008,
  "note": [
-  "Navigatore, radio e schermo di bordo su ogni mezzo; velocita massime vere"
+  "La voce del navigatore, in viaggio e in citta"
  ]
 }
