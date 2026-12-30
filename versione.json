@@ -1,12 +1,13 @@
 {
  "formato": 1,
- "n": 72,
- "v": "6.5",
+ "n": 73,
+ "v": "6.6",
  "minimo": 64,
- "file": "gioco/ga-72.bin",
- "byte": 562251,
+ "file": "gioco/ga-73.bin",
+ "byte": 582474,
  "note": [
-  "Aereo, nave e treno visti da dentro: guardi dal finestrino oppure salti il viaggio",
-  "Sgasa da fermo nelle auto e moto in vendita, nuove, usate e dai privati"
+  "Servizio a bordo: scegli cosa mangiare e bere, con lusso diverso per ogni classe",
+  "Traghetto, crociera, barca a vela, motoscafo e yacht, tutti da vivere dentro",
+  "Uber in otto categorie, dalla moto alla Rolls, oppure taxi normale"
  ]
 }
