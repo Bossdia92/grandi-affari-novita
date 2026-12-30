@@ -1,1 +1,31 @@
-# grandi-affari-novita
+# Grandi Affari · novità
+
+Da questa cartella il gioco **Grandi Affari** (dalla versione 6.1) prende da solo le attività e i negozi nuovi, senza aggiornare l'app.
+
+- Il file letto dal gioco è `novita.json`. Il gioco lo controlla ogni mezz'ora mentre si gioca.
+- Dentro ci sono solo descrizioni, mai programmi. Le voci sbagliate vengono scartate.
+- La cartella è pubblica: non va messo niente di personale.
+
+## Come si aggiunge un'attività
+
+Si aggiunge una voce in `attivita` e si aggiorna `data` in cima al file. Se la data è più vecchia di quella già scaricata, il gioco ignora il file.
+
+| Campo | Valori |
+|---|---|
+| `id` | nome unico: lettere minuscole, numeri e trattini |
+| `nome`, `emoji`, `testo`, `storia`, `fine` | i testi mostrati |
+| `modo` | `percorso`, `gara`, `raccolta`, `semina`, `consegne`, `foto`, `discesa` |
+| `ambiente` | `prato`, `citta`, `bosco`, `campagna`, `medit`, `neve`, `deserto`, `savana`, `giungla`, `spiaggia`, `mare`, `steppa` |
+| `mezzo` | `piedi`, `quad`, `jeep`, `cavallo`, `dromedario`, `slitta`, `barca`, `kayak`, `bici`, `sci`, `gommone`, oppure uno nuovo: `{"velocita": 12, "forma": [...]}` |
+| `quanti` | da 3 a 14 tappe o oggetti |
+| `cosa` | `nome`, `plurale`, `emoji` e una `forma` pronta oppure `pezzi` |
+| `addobbi` | `bandierine`, `gazebo`, `palco`, `abetenatale`, `pupazzo`, `arco`, `lampioni`, `castello`, `falo`, `tavoli`, `segnale`, `casetta`, `telescopio` |
+| `notte`, `fuochi` | `true` o `false` |
+| `dal`, `al` | `MM-GG` ogni anno, oppure `AAAA-MM-GG` una volta sola |
+| `dove` | facoltativo: `{"paese": "IT", "lat": 44.4, "lon": 8.9, "nome": "Genova"}` |
+
+I pezzi 3D sono liste: `["b", larghezza, altezza, profondità, "#colore", x, y, z]` (scatola), `["s", raggio, ...]` (palla), `["c", raggio sopra, raggio sotto, altezza, ...]` (cilindro), `["k", raggio, altezza, ...]` (cono), `["t", raggio, spessore, ...]` (anello).
+
+## Come si aggiunge un negozio
+
+Una voce in `negozi`: `id`, `nome`, `emoji`, `colore`, `livello`, `licenza`, `costo`, `prezzo`, `richiesta`, `banco` (`vase`, `giftstand`, `crates`, `fryer`, `bookcase`, `winerack`), `pezzi`, `merce`, tre `prodotti`.
