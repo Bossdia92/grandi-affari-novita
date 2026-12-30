@@ -1,11 +1,13 @@
 {
  "formato": 1,
- "n": 70,
- "v": "6.3",
+ "n": 71,
+ "v": "6.4",
  "minimo": 64,
- "file": "gioco/ga-70.bin",
- "byte": 513595,
+ "file": "gioco/ga-71.bin",
+ "byte": 543287,
  "note": [
-  "Auto rifatte in 3D una per una: 56 mezzi con fari, cerchi, interni, targa e segni d'usura"
+  "Interni di tutte le auto: ci si siede da guidatore, passeggero o dietro",
+  "Taxi e autobus visti da dentro, tre autobus da comprare e servizio di linea",
+  "Moto e scooter rifatti uno per uno"
  ]
 }
