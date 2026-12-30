@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 75,
- "v": "6.7",
+ "n": 76,
+ "v": "6.8",
  "minimo": 64,
- "file": "gioco/ga-75.bin",
- "byte": 591889,
+ "file": "gioco/ga-76.bin",
+ "byte": 594047,
  "note": [
-  "Viaggi con la tua auto: scegli se guidare tu in autostrada o andare in automatico"
+  "Viaggi in auto e moto: cruise control e guida tutta automatica, con frecce e sorpassi"
  ]
 }
