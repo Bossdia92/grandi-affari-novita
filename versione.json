@@ -1,11 +1,12 @@
 {
  "formato": 1,
- "n": 65,
- "v": "6.2.1",
+ "n": 66,
+ "v": "6.2.2",
  "minimo": 64,
- "file": "gioco/ga-65.bin",
- "byte": 487106,
+ "file": "gioco/ga-66.bin",
+ "byte": 488994,
  "note": [
-  "Nelle escursioni il tuo personaggio cammina fino al mezzo e ci sale: jeep, barca, quad, dromedario, slitta, cavallo e kayak"
+  "In alto leggi sempre dove sei: città, regione e Stato",
+  "Sulla carta del mondo e dell'Atlante c'è il nome del posto, non solo il puntino"
  ]
 }
