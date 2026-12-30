@@ -1,0 +1,11 @@
+{
+ "formato": 1,
+ "n": 65,
+ "v": "6.2.1",
+ "minimo": 64,
+ "file": "gioco/ga-65.bin",
+ "byte": 487106,
+ "note": [
+  "Nelle escursioni il tuo personaggio cammina fino al mezzo e ci sale: jeep, barca, quad, dromedario, slitta, cavallo e kayak"
+ ]
+}

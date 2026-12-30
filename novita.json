@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "data": "2026-12-30",
- "avvisi": ["Collegamento con GitHub riuscito: è arrivato il Gran premio dei go-kart"],
+ "avvisi": [],
  "attivita": [
   {"id": "fine-anno", "nome": "La notte di Capodanno", "emoji": "🎆", "testo": "Accendi le lanterne prima di mezzanotte", "modo": "semina", "ambiente": "citta", "mezzo": "piedi", "quanti": 9, "notte": true, "fuochi": true, "cosa": {"nome": "lanterna", "plurale": "lanterne", "emoji": "🏮", "forma": "lanterna"}, "addobbi": ["palco", "lampioni", "gazebo"], "folla": 24, "colori": ["#ff8a3a", "#ffd23a", "#e8477a"], "prezzo": 15, "minuti": 120, "dal": "12-27", "al": "01-05", "storia": "Tutta la città è al parco. Quando l'ultima lanterna è accesa partono i fuochi.", "fine": "Buon anno nuovo!"},
   {"id": "befana", "nome": "Le calze della Befana", "emoji": "🧦", "testo": "Porta le calze nelle case prima dell'alba", "modo": "consegne", "ambiente": "citta", "mezzo": "bici", "quanti": 6, "notte": true, "cosa": {"nome": "calza", "plurale": "calze", "emoji": "🧦", "pezzi": [["b", 0.36, 0.9, 0.3, "#c0261f", 0, 0.9, 0], ["b", 0.36, 0.3, 0.75, "#c0261f", 0, 0.45, 0.22], ["b", 0.44, 0.2, 0.38, "#f6fafd", 0, 1.38, 0], ["s", 0.13, "#f2c230", 0, 1.52, 0.05]]}, "addobbi": ["lampioni"], "folla": 0, "prezzo": 10, "minuti": 90, "dal": "01-02", "al": "01-08", "fine": "Le calze sono tutte appese."},

@@ -3,7 +3,8 @@
 Da questa cartella il gioco **Grandi Affari** (dalla versione 6.1) prende da solo le attività e i negozi nuovi, senza aggiornare l'app.
 
 - Il file letto dal gioco è `novita.json`. Il gioco lo controlla ogni mezz'ora mentre si gioca.
-- Dentro ci sono solo descrizioni, mai programmi. Le voci sbagliate vengono scartate.
+- In `novita.json` ci sono solo descrizioni. Le voci sbagliate vengono scartate.
+- Dalla versione 6.2 il gioco aggiorna anche se stesso: `versione.json` dice qual è l'ultima versione e la cartella `gioco` contiene il file, cifrato. Il gioco accetta solo file creati con la sua chiave, che qui non c'è.
 - La cartella è pubblica: non va messo niente di personale.
 
 ## Come si aggiunge un'attività
