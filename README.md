@@ -30,3 +30,10 @@ I pezzi 3D sono liste: `["b", larghezza, altezza, profondità, "#colore", x, y, 
 ## Come si aggiunge un negozio
 
 Una voce in `negozi`: `id`, `nome`, `emoji`, `colore`, `livello`, `licenza`, `costo`, `prezzo`, `richiesta`, `banco` (`vase`, `giftstand`, `crates`, `fryer`, `bookcase`, `winerack`), `pezzi`, `merce`, tre `prodotti`.
+
+## Regole per chi aggiunge
+
+- Non togliere mai un negozio: qualcuno potrebbe averlo aperto.
+- Prima di salvare: `python3 controlla.py` deve dire `TUTTO OK`.
+- Non toccare `versione.json` e la cartella `gioco`: servono all'aggiornamento dell'app.
+- Niente marchi, personaggi famosi o persone vere. Testi brevi, in italiano semplice.
