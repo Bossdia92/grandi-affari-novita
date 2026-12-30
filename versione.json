@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "n": 73,
- "v": "6.6",
+ "n": 74,
+ "v": "6.6.1",
  "minimo": 64,
- "file": "gioco/ga-73.bin",
- "byte": 582474,
+ "file": "gioco/ga-74.bin",
+ "byte": 584536,
  "note": [
-  "Servizio a bordo: scegli cosa mangiare e bere, con lusso diverso per ogni classe",
-  "Traghetto, crociera, barca a vela, motoscafo e yacht, tutti da vivere dentro",
-  "Uber in otto categorie, dalla moto alla Rolls, oppure taxi normale"
+  "Controllo completo: corse in taxi e Uber senza attraversare le altre auto, niente pioggia nell'abitacolo",
+  "Meno memoria usata: più fluido dopo tante auto e tanti viaggi",
+  "Taxi o Uber anche da annunci, giornale e serate"
  ]
 }
