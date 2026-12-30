@@ -1,12 +1,11 @@
 {
  "formato": 1,
- "n": 69,
- "v": "6.2.5",
+ "n": 70,
+ "v": "6.3",
  "minimo": 64,
- "file": "gioco/ga-69.bin",
- "byte": 500441,
+ "file": "gioco/ga-70.bin",
+ "byte": 513595,
  "note": [
-  "Porta 🚪 Esci sempre in alto durante gare, attività e visite",
-  "Rally delle Langhe: un chilometro tra vigneti e castelli, da correre o da guardare"
+  "Auto rifatte in 3D una per una: 56 mezzi con fari, cerchi, interni, targa e segni d'usura"
  ]
 }
