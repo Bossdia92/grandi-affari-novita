@@ -1,13 +1,12 @@
 {
  "formato": 1,
- "n": 71,
- "v": "6.4",
+ "n": 72,
+ "v": "6.5",
  "minimo": 64,
- "file": "gioco/ga-71.bin",
- "byte": 543287,
+ "file": "gioco/ga-72.bin",
+ "byte": 562251,
  "note": [
-  "Interni di tutte le auto: ci si siede da guidatore, passeggero o dietro",
-  "Taxi e autobus visti da dentro, tre autobus da comprare e servizio di linea",
-  "Moto e scooter rifatti uno per uno"
+  "Aereo, nave e treno visti da dentro: guardi dal finestrino oppure salti il viaggio",
+  "Sgasa da fermo nelle auto e moto in vendita, nuove, usate e dai privati"
  ]
 }
