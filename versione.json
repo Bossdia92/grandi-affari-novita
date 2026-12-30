@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 76,
- "v": "6.8",
+ "n": 77,
+ "v": "6.9",
  "minimo": 64,
- "file": "gioco/ga-76.bin",
- "byte": 594047,
+ "file": "gioco/ga-77.bin",
+ "byte": 599448,
  "note": [
-  "Viaggi in auto e moto: cruise control e guida tutta automatica, con frecce e sorpassi"
+  "Navigatore, radio e schermo di bordo su ogni mezzo; velocita massime vere"
  ]
 }
