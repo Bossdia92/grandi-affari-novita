@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 84,
- "v": "7.3",
+ "n": 85,
+ "v": "7.4",
  "minimo": 64,
- "file": "gioco/ga-84.bin",
- "byte": 1128593,
+ "file": "gioco/ga-85.bin",
+ "byte": 1180264,
  "note": [
-  "Cruise e automatico: velocita che segue i limiti oppure libera"
+  "Consumi, liquidi, cofano e portiere che si aprono, suoni veri dei motori"
  ]
 }
