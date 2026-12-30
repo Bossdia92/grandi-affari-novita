@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 83,
- "v": "7.2.1",
+ "n": 84,
+ "v": "7.3",
  "minimo": 64,
- "file": "gioco/ga-83.bin",
- "byte": 1123509,
+ "file": "gioco/ga-84.bin",
+ "byte": 1128593,
  "note": [
-  "Nomi su ogni sosta, scelta dal navigatore, dalla mappa e dallo schermo dell'auto"
+  "Cruise e automatico: velocita che segue i limiti oppure libera"
  ]
 }
