@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 85,
- "v": "7.4",
+ "n": 86,
+ "v": "7.5",
  "minimo": 64,
- "file": "gioco/ga-85.bin",
- "byte": 1180264,
+ "file": "gioco/ga-86.bin",
+ "byte": 1183058,
  "note": [
-  "Consumi, liquidi, cofano e portiere che si aprono, suoni veri dei motori"
+  "Minimappa a piedi; portiere, motore e bagagliaio in prima persona"
  ]
 }
