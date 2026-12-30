@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 81,
- "v": "7.1.1",
+ "n": 82,
+ "v": "7.2",
  "minimo": 64,
- "file": "gioco/ga-81.bin",
- "byte": 1108163,
+ "file": "gioco/ga-82.bin",
+ "byte": 1123506,
  "note": [
-  "Strade vere, cartelli, aree di servizio, distributori e colonnine in tutto il mondo"
+  "Nomi su ogni sosta, scelta dal navigatore, dalla mappa e dallo schermo dell'auto"
  ]
 }
