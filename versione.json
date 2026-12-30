@@ -1,10 +1,10 @@
 {
  "formato": 1,
- "n": 80,
- "v": "7.1",
+ "n": 81,
+ "v": "7.1.1",
  "minimo": 64,
- "file": "gioco/ga-80.bin",
- "byte": 1108101,
+ "file": "gioco/ga-81.bin",
+ "byte": 1108163,
  "note": [
   "Strade vere, cartelli, aree di servizio, distributori e colonnine in tutto il mondo"
  ]
