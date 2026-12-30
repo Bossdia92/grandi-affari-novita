@@ -16,7 +16,7 @@ Si aggiunge una voce in `attivita` e si aggiorna `data` in cima al file. Se la d
 | `nome`, `emoji`, `testo`, `storia`, `fine` | i testi mostrati |
 | `modo` | `percorso`, `gara`, `raccolta`, `semina`, `consegne`, `foto`, `discesa` |
 | `ambiente` | `prato`, `citta`, `bosco`, `campagna`, `medit`, `neve`, `deserto`, `savana`, `giungla`, `spiaggia`, `mare`, `steppa` |
-| `mezzo` | `piedi`, `quad`, `jeep`, `cavallo`, `dromedario`, `slitta`, `barca`, `kayak`, `bici`, `sci`, `gommone`, oppure uno nuovo: `{"velocita": 12, "forma": [...]}` |
+| `mezzo` | `piedi`, `quad`, `jeep`, `cavallo`, `dromedario`, `slitta`, `barca`, `kayak`, `bici`, `sci`, `gommone`, oppure uno nuovo: `{"velocita": 12, "forma": [...], "sella": [x, y, z, "s"]}` (la sella dice dove sta il personaggio: `s` seduto, `c` a cavallo, `p` in piedi, `k` gambe distese, `b` in bici) |
 | `quanti` | da 3 a 14 tappe o oggetti |
 | `cosa` | `nome`, `plurale`, `emoji` e una `forma` pronta oppure `pezzi` |
 | `addobbi` | `bandierine`, `gazebo`, `palco`, `abetenatale`, `pupazzo`, `arco`, `lampioni`, `castello`, `falo`, `tavoli`, `segnale`, `casetta`, `telescopio` |
