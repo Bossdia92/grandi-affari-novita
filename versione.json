@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 79,
- "v": "7.0",
+ "n": 80,
+ "v": "7.1",
  "minimo": 64,
- "file": "gioco/ga-79.bin",
- "byte": 1056008,
+ "file": "gioco/ga-80.bin",
+ "byte": 1108101,
  "note": [
-  "La voce del navigatore, in viaggio e in citta"
+  "Strade vere, cartelli, aree di servizio, distributori e colonnine in tutto il mondo"
  ]
 }
