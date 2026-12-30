@@ -1,11 +1,12 @@
 {
  "formato": 1,
- "n": 68,
- "v": "6.2.4",
+ "n": 69,
+ "v": "6.2.5",
  "minimo": 64,
- "file": "gioco/ga-68.bin",
- "byte": 499708,
+ "file": "gioco/ga-69.bin",
+ "byte": 500441,
  "note": [
+  "Porta 🚪 Esci sempre in alto durante gare, attività e visite",
   "Rally delle Langhe: un chilometro tra vigneti e castelli, da correre o da guardare"
  ]
 }
