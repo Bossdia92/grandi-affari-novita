@@ -1,12 +1,13 @@
 {
  "formato": 1,
- "n": 89,
- "v": "7.8",
+ "n": 90,
+ "v": "7.9",
  "minimo": 64,
- "file": "gioco/ga-89.bin",
- "byte": 1218648,
+ "file": "gioco/ga-90.bin",
+ "byte": 1226526,
  "note": [
-  "Con carburante, olio o acqua bassi puoi andare subito dal distributore più vicino",
-  "Al distributore: Rifornisci tutto insieme"
+  "Guasti veri: il motore fuma, la carrozzeria si ammacca, le gomme si forano",
+  "Nuova autofficina in cui si entra, con riparazioni pezzo per pezzo",
+  "Carro attrezzi, ruota di scorta e meccanico in viaggio"
  ]
 }
