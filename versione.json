@@ -1,13 +1,12 @@
 {
  "formato": 1,
- "n": 88,
- "v": "7.7",
+ "n": 89,
+ "v": "7.8",
  "minimo": 64,
- "file": "gioco/ga-88.bin",
- "byte": 1203767,
+ "file": "gioco/ga-89.bin",
+ "byte": 1218648,
  "note": [
-  "Smartphone nuovo: contatti, messaggi, chiamate, fotocamera, galleria e screenshot",
-  "Chi conosci alle feste o in discoteca si salva in rubrica da solo",
-  "Corretto un errore della 7.6 nei viaggi in auto"
+  "Con carburante, olio o acqua bassi puoi andare subito dal distributore più vicino",
+  "Al distributore: Rifornisci tutto insieme"
  ]
 }
