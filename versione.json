@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 97,
- "v": "8.6",
+ "n": 98,
+ "v": "8.7",
  "minimo": 64,
- "file": "gioco/ga-97.bin",
- "byte": 1238632,
+ "file": "gioco/ga-98.bin",
+ "byte": 1251977,
  "note": [
-  "Sistemati gli interni che sparivano dopo una sosta; in viaggio il tasto Visuale cambia tra 6 visuali"
+  "Benzina, gasolio, ibrida o elettrica: scritto su ogni auto e sulla tua mentre guidi; al distributore se sbagli pompa te lo dice"
  ]
 }
