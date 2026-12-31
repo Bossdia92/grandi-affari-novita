@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 95,
- "v": "8.4",
+ "n": 96,
+ "v": "8.5",
  "minimo": 64,
- "file": "gioco/ga-95.bin",
- "byte": 1247917,
+ "file": "gioco/ga-96.bin",
+ "byte": 1248918,
  "note": [
-  "Navigatore dell'auto: tocca Vai a, scrivi dove vuoi andare e parti subito; puoi cambiare meta anche in viaggio"
+  "Viaggi: tocca Parti subito e sei in strada, senza impostare niente; la meta la scegli dopo, se vuoi"
  ]
 }
