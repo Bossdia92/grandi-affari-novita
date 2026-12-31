@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "n": 90,
- "v": "7.9",
+ "n": 91,
+ "v": "8.0",
  "minimo": 64,
- "file": "gioco/ga-90.bin",
- "byte": 1226526,
+ "file": "gioco/ga-91.bin",
+ "byte": 1233809,
  "note": [
-  "Guasti veri: il motore fuma, la carrozzeria si ammacca, le gomme si forano",
-  "Nuova autofficina in cui si entra, con riparazioni pezzo per pezzo",
-  "Carro attrezzi, ruota di scorta e meccanico in viaggio"
+  "Guida libera: in città o fuori, senza scegliere un viaggio",
+  "Tasto GAS per sgasare da fermo",
+  "Infotainment con film, YouTube, notizie e temperatura fuori"
  ]
 }
