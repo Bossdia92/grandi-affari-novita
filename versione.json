@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 93,
- "v": "8.2",
+ "n": 94,
+ "v": "8.3",
  "minimo": 64,
- "file": "gioco/ga-93.bin",
- "byte": 1243710,
+ "file": "gioco/ga-94.bin",
+ "byte": 1245350,
  "note": [
-  "YouTube, film, notizie, meteo e navigatore si vedono sullo schermo vero del cruscotto; con Ingrandisci diventano a tutto schermo"
+  "Film, YouTube e notizie restano accesi sul cruscotto mentre guidi con la visuale del volante"
  ]
 }
