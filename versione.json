@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 94,
- "v": "8.3",
+ "n": 95,
+ "v": "8.4",
  "minimo": 64,
- "file": "gioco/ga-94.bin",
- "byte": 1245350,
+ "file": "gioco/ga-95.bin",
+ "byte": 1247917,
  "note": [
-  "Film, YouTube e notizie restano accesi sul cruscotto mentre guidi con la visuale del volante"
+  "Navigatore dell'auto: tocca Vai a, scrivi dove vuoi andare e parti subito; puoi cambiare meta anche in viaggio"
  ]
 }
