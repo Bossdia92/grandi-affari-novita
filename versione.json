@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "n": 91,
- "v": "8.0",
+ "n": 92,
+ "v": "8.1",
  "minimo": 64,
- "file": "gioco/ga-91.bin",
- "byte": 1233809,
+ "file": "gioco/ga-92.bin",
+ "byte": 1240142,
  "note": [
-  "Guida libera: in città o fuori, senza scegliere un viaggio",
-  "Tasto GAS per sgasare da fermo",
-  "Infotainment con film, YouTube, notizie e temperatura fuori"
+  "Dallo schermo dell'auto cerchi video, film, notizie, meteo e radio senza uscire",
+  "Notizie vere da leggere o ascoltare",
+  "Gradi veri, ore e giorni per qualunque città"
  ]
 }
