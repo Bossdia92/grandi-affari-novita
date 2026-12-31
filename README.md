@@ -35,5 +35,5 @@ Una voce in `negozi`: `id`, `nome`, `emoji`, `colore`, `livello`, `licenza`, `co
 
 - Non togliere mai un negozio: qualcuno potrebbe averlo aperto.
 - Prima di salvare: `python3 controlla.py` deve dire `TUTTO OK`.
-- Non toccare `versione.json` e la cartella `gioco`: servono all'aggiornamento dell'app.
+- Non toccare `versione.json` e le cartelle `gioco` e `voce`: servono all'app.
 - Niente marchi, personaggi famosi o persone vere. Testi brevi, in italiano semplice.

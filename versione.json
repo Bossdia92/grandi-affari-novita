@@ -1,11 +1,12 @@
 {
  "formato": 1,
- "n": 86,
- "v": "7.5",
+ "n": 87,
+ "v": "7.6",
  "minimo": 64,
- "file": "gioco/ga-86.bin",
- "byte": 1183058,
+ "file": "gioco/ga-87.bin",
+ "byte": 1192384,
  "note": [
-  "Minimappa a piedi; portiere, motore e bagagliaio in prima persona"
+  "Audioguida: ogni monumento e museo si può leggere oppure ascoltare",
+  "Il selfie scatta davvero la foto, col posto alle spalle, e resta nell'album"
  ]
 }
