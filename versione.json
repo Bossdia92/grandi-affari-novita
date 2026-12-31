@@ -1,13 +1,11 @@
 {
  "formato": 1,
- "n": 92,
- "v": "8.1",
+ "n": 93,
+ "v": "8.2",
  "minimo": 64,
- "file": "gioco/ga-92.bin",
- "byte": 1240142,
+ "file": "gioco/ga-93.bin",
+ "byte": 1243710,
  "note": [
-  "Dallo schermo dell'auto cerchi video, film, notizie, meteo e radio senza uscire",
-  "Notizie vere da leggere o ascoltare",
-  "Gradi veri, ore e giorni per qualunque città"
+  "YouTube, film, notizie, meteo e navigatore si vedono sullo schermo vero del cruscotto; con Ingrandisci diventano a tutto schermo"
  ]
 }
