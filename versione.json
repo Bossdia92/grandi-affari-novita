@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 98,
- "v": "8.7",
+ "n": 99,
+ "v": "8.8",
  "minimo": 64,
- "file": "gioco/ga-98.bin",
- "byte": 1251977,
+ "file": "gioco/ga-99.bin",
+ "byte": 1243916,
  "note": [
-  "Benzina, gasolio, ibrida o elettrica: scritto su ogni auto e sulla tua mentre guidi; al distributore se sbagli pompa te lo dice"
+  "Responsabili: ordinano la merce che manca e riempiono gli scaffali in tutte le tue attività"
  ]
 }
