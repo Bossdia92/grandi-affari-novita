@@ -1,12 +1,13 @@
 {
  "formato": 1,
- "n": 87,
- "v": "7.6",
+ "n": 88,
+ "v": "7.7",
  "minimo": 64,
- "file": "gioco/ga-87.bin",
- "byte": 1203943,
+ "file": "gioco/ga-88.bin",
+ "byte": 1203767,
  "note": [
-  "Audioguida: ogni monumento e museo si può leggere oppure ascoltare",
-  "Il selfie scatta davvero la foto, col posto alle spalle, e resta nell'album"
+  "Smartphone nuovo: contatti, messaggi, chiamate, fotocamera, galleria e screenshot",
+  "Chi conosci alle feste o in discoteca si salva in rubrica da solo",
+  "Corretto un errore della 7.6 nei viaggi in auto"
  ]
 }
