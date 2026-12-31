@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 96,
- "v": "8.5",
+ "n": 97,
+ "v": "8.6",
  "minimo": 64,
- "file": "gioco/ga-96.bin",
- "byte": 1248918,
+ "file": "gioco/ga-97.bin",
+ "byte": 1238632,
  "note": [
-  "Viaggi: tocca Parti subito e sei in strada, senza impostare niente; la meta la scegli dopo, se vuoi"
+  "Sistemati gli interni che sparivano dopo una sosta; in viaggio il tasto Visuale cambia tra 6 visuali"
  ]
 }
