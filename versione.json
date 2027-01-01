@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 100,
- "v": "9.0",
+ "n": 101,
+ "v": "9.1",
  "minimo": 64,
- "file": "gioco/ga-100.bin",
- "byte": 1286965,
+ "file": "gioco/ga-101.bin",
+ "byte": 1315752,
  "note": [
-  "Relazioni vere: scrivi tu i messaggi, esci con amici, fidanzata e figli; cinema in cui si entra"
+  "Messaggi e dialoghi dal vivo: le persone rispondono a quello che scrivi e reagiscono con i fatti"
  ]
 }
