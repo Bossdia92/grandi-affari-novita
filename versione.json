@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 99,
- "v": "8.8",
+ "n": 100,
+ "v": "9.0",
  "minimo": 64,
- "file": "gioco/ga-99.bin",
- "byte": 1243916,
+ "file": "gioco/ga-100.bin",
+ "byte": 1286965,
  "note": [
-  "Responsabili: ordinano la merce che manca e riempiono gli scaffali in tutte le tue attività"
+  "Relazioni vere: scrivi tu i messaggi, esci con amici, fidanzata e figli; cinema in cui si entra"
  ]
 }
