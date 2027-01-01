@@ -31,9 +31,13 @@ I pezzi 3D sono liste: `["b", larghezza, altezza, profondità, "#colore", x, y, 
 
 Una voce in `negozi`: `id`, `nome`, `emoji`, `colore`, `livello`, `licenza`, `costo`, `prezzo`, `richiesta`, `banco` (`vase`, `giftstand`, `crates`, `fryer`, `bookcase`, `winerack`), `pezzi`, `merce`, tre `prodotti`.
 
+## I film in sala
+
+`cinema` è la lista dei film usciti o in uscita nei cinema italiani: `["Titolo italiano", "AAAA-MM-GG", "Genere"]`, con la data di uscita italiana. Il gioco li mostra dal giorno di uscita per 38 giorni; se un film resta di più si aggiunge una quarta voce con l'ultimo giorno. Quelli con data futura vanno in «Prossimamente». Solo film e date trovati su fonti vere.
+
 ## Regole per chi aggiunge
 
 - Non togliere mai un negozio: qualcuno potrebbe averlo aperto.
 - Prima di salvare: `python3 controlla.py` deve dire `TUTTO OK`.
 - Non toccare `versione.json` e le cartelle `gioco` e `voce`: servono all'app.
-- Niente marchi, personaggi famosi o persone vere. Testi brevi, in italiano semplice.
+- Niente marchi, personaggi famosi o persone vere (i titoli dei film in `cinema` vanno bene). Testi brevi, in italiano semplice.

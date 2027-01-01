@@ -37,4 +37,7 @@ ids=set()
 for n in j['negozi']:
     t='negozio '+str(n.get('id'));no(re.fullmatch(r'[a-z0-9]{2,30}',n.get('id','')),t+': id');no(n['id'] not in ids,t+': doppione');ids.add(n['id']);no(0<len(n.get('nome',''))<=28,t+': nome fino a 28');no(re.fullmatch(r'#[0-9a-f]{6}',n.get('colore','')),t+': colore')
     no(1<=n['livello']<=20,t+': livello');no(n['costo']*1.2<=n['prezzo']<=n['costo']*6,t+': prezzo tra 1.2 e 6 volte il costo');no(.5<=n['richiesta']<=14,t+': richiesta');no(n['banco'] in 'vase giftstand crates fryer bookcase winerack'.split(),t+': banco');no(len(n['prodotti'])==3 and all(p.get('nome') and p.get('emoji') and len(p['nome'])<=22 for p in n['prodotti']),t+': tre prodotti')
+C=j.get('cinema',[]);no(isinstance(C,list) and len(C)<=120,'cinema: massimo 120');V=set()
+for x in C:
+    no(isinstance(x,list) and 3<=len(x)<=4 and 0<len(x[0])<=70 and re.fullmatch(r'\d{4}-\d\d-\d\d',x[1]) and (len(x)<4 or re.fullmatch(r'\d{4}-\d\d-\d\d',x[3])),'cinema: '+str(x));no(x[0].lower() not in V,'cinema doppione '+str(x[0]));V.add(x[0].lower())
 print('\n'.join('ERRORE '+e for e in E) or 'TUTTO OK: %d attivita, %d negozi, data %s'%(len(j['attivita']),len(j['negozi']),j['data']));sys.exit(bool(E))
