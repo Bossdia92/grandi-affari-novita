@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 110,
- "v": "12.1",
+ "n": 111,
+ "v": "12.2",
  "minimo": 64,
- "file": "gioco/ga-110.bin",
- "byte": 1447023,
+ "file": "gioco/ga-111.bin",
+ "byte": 1448511,
  "note": [
-  "12.1: corretta la chiusura improvvisa; concerto e feste molto più leggeri; se capita, il gioco si alleggerisce da solo"
+  "12.2: il personaggio non resta più bloccato in casa; tasto Sono bloccato nel Menu"
  ]
 }
