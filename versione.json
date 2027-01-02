@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 108,
- "v": "11.0",
+ "n": 109,
+ "v": "12.0",
  "minimo": 64,
- "file": "gioco/ga-108.bin",
- "byte": 1416220,
+ "file": "gioco/ga-109.bin",
+ "byte": 1445962,
  "note": [
-  "Si parla faccia a faccia con volti che si muovono e voce vera, si beve, ci si siede, si sta alla cassa, auto che molleggiano"
+  "12.0: auto solide e niente incastri, suoni della città e delle persone, videochiamate, un golden retriever tutto tuo, concerto del sabato, feste vere, camerino"
  ]
 }
