@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 112,
- "v": "12.3",
+ "n": 113,
+ "v": "12.4",
  "minimo": 64,
- "file": "gioco/ga-112.bin",
- "byte": 1448831,
+ "file": "gioco/ga-113.bin",
+ "byte": 1449164,
  "note": [
-  "12.3: la cena chiesta in casa non può più lasciarti bloccato; tasto Sono bloccato nel Menu"
+  "12.4: trovato il difetto dopo la cena: le gambe sparivano alla fine delle scene"
  ]
 }
