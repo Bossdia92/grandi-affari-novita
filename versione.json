@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 111,
- "v": "12.2",
+ "n": 112,
+ "v": "12.3",
  "minimo": 64,
- "file": "gioco/ga-111.bin",
- "byte": 1448511,
+ "file": "gioco/ga-112.bin",
+ "byte": 1448831,
  "note": [
-  "12.2: il personaggio non resta più bloccato in casa; tasto Sono bloccato nel Menu"
+  "12.3: la cena chiesta in casa non può più lasciarti bloccato; tasto Sono bloccato nel Menu"
  ]
 }
