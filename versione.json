@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "n": 113,
- "v": "12.4",
+ "n": 114,
+ "v": "12.5",
  "minimo": 64,
- "file": "gioco/ga-113.bin",
- "byte": 1449164,
+ "file": "gioco/ga-114.bin",
+ "byte": 1437802,
  "note": [
-  "12.4: trovato il difetto dopo la cena: le gambe sparivano alla fine delle scene"
+  "12.5: corretto il blocco in casa: il cane riempiva la memoria del telefono"
  ]
 }
